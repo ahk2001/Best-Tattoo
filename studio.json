@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Best Tattoo",
+    "tagline": "Estudio de Tatuajes & Barbershop",
+    "city": "Linares",
+    "neighborhood": "Jaén",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "BEST TATTOO — Estudio de Tatuajes & Barbershop en Linares (Jaén)",
+    "description": "Estudio de tatuajes y barbershop en Linares, Jaén. Especialistas en Realismo en blanco y negro, Realismo a color, Blackwork, Anime y retrato bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34661687080",
+    "phone_display": "+34 661 687 080",
+    "instagram_handle": "best_tattoo_linares",
+    "instagram_url": "https://www.instagram.com/best_tattoo_linares/",
+    "address": "Calle Guillén, 37 · 23700 Linares, Jaén",
+    "schedule": "Lunes a Sábado · 10:00 a 13:30 (tardes con cita previa)",
+    "maps_query": "Best Tattoo - Barbershop, Calle Guillen 37, Linares, Jaen, Espana",
+    "whatsapp_default_msg": "Hola Best Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Best Tattoo - Barbershop",
+    "legal_address": "Calle Guillén, 37, 23700 Linares, Jaén, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.png"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Realismo sólido, contraste limpio y detalle preciso <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje de realismo en negro y gris de Superman con detalle en rojo en antebrazo",
+        "title": "Daily Planet",
+        "category": "realismo",
+        "artist": "Miguel Morales",
+        "style_label": "Realismo B&G · 6h sesión",
+        "year": "2025",
+        "caption": "REALISMO / MIGUEL MORALES · ANTEBRAZO · SESIÓN DE 6 HORAS — RETRATO Y MICRODETALLE"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de realismo a color de Michael Jordan con camiseta de los Chicago Bulls",
+        "title": "Air Jordan 23",
+        "category": "realismo",
+        "artist": "Cristian Nágera",
+        "style_label": "Realismo Color · 7h sesión",
+        "year": "2025",
+        "caption": "REALISMO COLOR / CRISTIAN NÁGERA · BRAZO · SESIÓN DE 7 HORAS — RETRATO DEPORTIVO"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje de realismo en blanco y negro de elefante africano y sabana en antebrazo",
+        "title": "Sabana africana",
+        "category": "realismo",
+        "artist": "Panty",
+        "style_label": "Realismo B&G · 5h sesión",
+        "year": "2025",
+        "caption": "REALISMO / PANTY · ANTEBRAZO · SESIÓN DE 5 HORAS — FAUNA Y TEXTURAS EN GRISES"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje estilo anime en negro y gris de Goku y Gohan de Dragon Ball en antebrazo",
+        "title": "Goku & Gohan",
+        "category": "blackwork",
+        "artist": "Cristian Nágera",
+        "style_label": "Anime B&G · 5h sesión",
+        "year": "2025",
+        "caption": "ANIME / CRISTIAN NÁGERA · ANTEBRAZO · SESIÓN DE 5 HORAS — SOMBRAS Y TRAZO LIMPIO"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje manga completa a color de guacamayo y rana tropical en brazo",
+        "title": "Selva a color",
+        "category": "realismo",
+        "artist": "Miguel Morales",
+        "style_label": "Realismo Color · Manga completa",
+        "year": "2025",
+        "caption": "REALISMO COLOR / MIGUEL MORALES · BRAZO COMPLETO — SATURACIÓN Y DEGRADADOS TROPICALES"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista residente",
+    "name": "Panty",
+    "specialty": "Realismo & Black and Grey",
+    "image": "assets/images/artist-01.jpg",
+    "alt": "Tatuador trabajando en cabina en Best Tattoo - Barbershop Linares"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje de realismo en negro y gris de tigre rugiendo con detalle en ojos",
+        "tab_title": "Tigre en realismo",
+        "tab_subtitle": "Realismo B&G · Panty",
+        "stage_title": "Tigre rugiendo en negro y gris",
+        "desc": "Trabajo de alto contraste con foco en la textura del pelaje, brillos blancos estratégicos y mirada en tono ámbar sutil para dar profundidad.",
+        "artist": "Panty",
+        "zone": "Brazo exterior",
+        "duration": "6 horas · 1 sesión",
+        "style": "Realismo B&G"
+      },
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Tatuaje realista en negro y gris de Cristo con corona de espinas y cruz",
+        "tab_title": "Cristo y la cruz",
+        "tab_subtitle": "Realismo B&G · Miguel Morales",
+        "stage_title": "Composición sacra en brazo",
+        "desc": "Escena religiosa integrada en hombro con transiciones suaves de sombra, volumen anatómico y perspectiva atmosférica en el fondo.",
+        "artist": "Miguel Morales",
+        "zone": "Hombro y bíceps",
+        "duration": "7 horas · 1 sesión",
+        "style": "Realismo B&G"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje realista de Virgen Dolorosa con lágrimas y corazón en hombro",
+        "tab_title": "Virgen Dolorosa",
+        "tab_subtitle": "Realismo B&G · Miguel Morales",
+        "stage_title": "Virgen Dolorosa y corazón",
+        "desc": "Retrato devocional con especial atención al velo, textura de encaje y reflejos húmedos en la mirada para lograr un relieve natural.",
+        "artist": "Miguel Morales",
+        "zone": "Hombro superior",
+        "duration": "6,5 horas · 1 sesión",
+        "style": "Realismo B&G"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje estilo ilustración en negro y gris de Jack Skellington y Sally",
+        "tab_title": "Jack y Sally",
+        "tab_subtitle": "Ilustración B&G · Cristian Nágera",
+        "stage_title": "Pesadilla antes de Navidad",
+        "desc": "Composición continua en antebrazo con líneas definidas, tramas de sombreado tipo grabado y degradados limpios entre personajes.",
+        "artist": "Cristian Nágera",
+        "zone": "Antebrazo completo",
+        "duration": "5 horas · 1 sesión",
+        "style": "Ilustración B&G"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza de las cabinas y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me tatué un retrato en realismo y el nivel de detalle es increíble. Desde el primer momento te asesoran con total sinceridad.\"",
+        "detail": "Estudio impecable, material abierto delante del cliente y un ambiente muy cercano durante toda la sesión.",
+        "author": "Alejandro Ruiz",
+        "initials": "AR",
+        "style": "Realismo B&G"
+      },
+      {
+        "quote": "\"El mejor estudio de Linares sin duda. Me hice una pieza a color y los tonos siguen vivos como el primer día.\"",
+        "detail": "Te explican cada paso de la curación y resuelven cualquier duda por WhatsApp sin prisas.",
+        "author": "Elena Moreno",
+        "initials": "EM",
+        "style": "Realismo Color"
+      },
+      {
+        "quote": "\"Fui para una pieza de anime en el antebrazo y superó todas mis expectativas. Trazo limpio y sombras brutales.\"",
+        "detail": "Gran equipo de profesionales, trato de diez y diseño adaptado al milímetro a la forma del brazo.",
+        "author": "Javier Torres",
+        "initials": "JT",
+        "style": "Anime B&G"
+      },
+      {
+        "quote": "\"Vine recomendado por un amigo y ya estoy pensando en el siguiente proyecto. Profesionalidad y limpieza de 10.\"",
+        "detail": "Tanto la parte de estudio de tatuaje como el espacio de barbershop tienen un cuidado espectacular.",
+        "author": "David Expósito",
+        "initials": "DE",
+        "style": "Ilustración"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la reserva y la señal para pedir cita?",
+      "answer": "Para bloquear día y cabina solicitamos una señal que se descuenta íntegramente del precio final del tatuaje. Escríbenos por WhatsApp con tu idea, zona y tamaño aproximado para darte presupuesto y disponibilidad."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar la sesión protegemos la zona y te damos las pautas completas: lavado suave con jabón neutro, hidratación ligera, evitar sol directo, piscina o playa durante al menos 15 días y no rascar ni arrancar pielecillas."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima para tatuarse en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la cita."
+    },
+    {
+      "question": "¿Qué estilos trabajáis en Best Tattoo?",
+      "answer": "Trabajamos principalmente Realismo en blanco y negro y a color, retratos, Anime, Ilustración, Blackwork y piezas personalizadas a medida según tu idea."
+    },
+    {
+      "question": "¿Hacéis diseño personalizado o puedo traer mi propia referencia?",
+      "answer": "Puedes enviarnos tus referencias por WhatsApp y las adaptamos a un diseño único pensado para tu anatomía, tamaño y zona del cuerpo."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo B&G", "Realismo Color", "Anime", "Ilustración", "Blackwork", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (10:00–13:30)", "default": false },
+      { "label": "Tarde (cita previa)", "value": "Tarde (con cita previa)", "default": false }
+    ]
+  }
+}

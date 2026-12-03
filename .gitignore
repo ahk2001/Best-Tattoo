@@ -1,0 +1,12 @@
+# Sistema / SO
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel / Ambiente
+.vercel
+.env
+.env.*
+
+# Rascunhos internos (não publicar)
+info.txt
