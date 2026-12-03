@@ -30,7 +30,7 @@
   "images": {
     "hero_desktop": "assets/images/homedesktop.png",
     "hero_mobile": "assets/images/homemobile.png",
-    "studio_space": "assets/images/studio-space.png"
+    "studio_space": "assets/images/homedesktop.png"
   },
   "works_section": {
     "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Realismo sólido, contraste limpio y detalle preciso <span>en nuestra piel.</span>",
@@ -88,11 +88,11 @@
     ]
   },
   "artist": {
-    "role_eyebrow": "Artista residente",
-    "name": "Panty",
-    "specialty": "Realismo & Black and Grey",
-    "image": "assets/images/artist-01.jpg",
-    "alt": "Tatuador trabajando en cabina en Best Tattoo - Barbershop Linares"
+    "role_eyebrow": "Director & Artista principal",
+    "name": "Cristian Nágera",
+    "specialty": "Realismo & Microrealismo",
+    "image": "assets/images/artist-01.png",
+    "alt": "Cristian Nágera, director y artista principal de Best Tattoo - Barbershop"
   },
   "showcase": {
     "eyebrow": "Archivo técnico · Sin filtros",

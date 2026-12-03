@@ -839,7 +839,7 @@
     const isMobile = window.innerWidth < 768;
     const bgAssets = [
       isMobile ? 'assets/images/homemobile.png' : 'assets/images/homedesktop.png',
-      'assets/images/studio-space.png'
+      'assets/images/homedesktop.png'
     ];
 
     const domImgs = Array.from(document.querySelectorAll('img'));
